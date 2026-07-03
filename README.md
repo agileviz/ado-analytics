@@ -9,6 +9,8 @@ that gap, and nothing more. It's open source because it is the only
 server-side code that touches customer Azure DevOps data, and you shouldn't
 have to take my word for what it does.
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/quality_gate?project=agileviz_ado-analytics)](https://sonarcloud.io/summary/new_code?id=agileviz_ado-analytics)
+
 ## What it does
 
 1. Accepts a `GET /analytics?query=<odata-url>` request from an allowed
